@@ -78,7 +78,7 @@ triomphe = { version = "0.1", default-features = false }
 humantime = "2"
 humantime-serde = "1"
 rustls-pemfile = "2"
-smallvec = "1"
+smallvec = "2"
 smallvec-wrapper = { version = "0.4", default-features = false }
 smol_str = { version = "0.3", default-features = false }
 rand = { version = "0.10", default-features = false }
